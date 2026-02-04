@@ -1,4 +1,4 @@
-package com.fnkcode.fnkworkers.workers;
+package com.fnkcode.fnkworkers.workers.dummy;
 
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.context.annotation.Profile;

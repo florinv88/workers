@@ -1,13 +1,13 @@
 package com.fnkcode.fnkworkers.task;
 
-import com.fnkcode.fnkworkers.workers.AbstractWorker;
+import com.fnkcode.fnkworkers.workers.dummy.AbstractWorker;
 import lombok.RequiredArgsConstructor;
 import org.springframework.scheduling.annotation.Scheduled;
 import org.springframework.stereotype.Component;
 
 @Component
 @RequiredArgsConstructor
-public class WorkerTask {
+public class DummyWorkerTask {
 
     private final AbstractWorker abstractWorker;
 
